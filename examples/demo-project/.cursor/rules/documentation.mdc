@@ -1,0 +1,6 @@
+---
+description: Example documentation rule used only to demonstrate Cursor Rules Doctor
+alwaysApply: false
+---
+
+When editing files under `docs/`, keep headings concise and verify every external link.

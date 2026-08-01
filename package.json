@@ -1,0 +1,39 @@
+{
+  "name": "cursor-rules-doctor",
+  "version": "0.1.0",
+  "description": "Local, zero-dependency structural diagnostic for Cursor project rules.",
+  "type": "module",
+  "bin": {
+    "cursor-rules-doctor": "bin/cursor-rules-doctor.mjs"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "doctor": "node bin/cursor-rules-doctor.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/almandas-labs/cursor-rules-doctor.git"
+  },
+  "homepage": "https://github.com/almandas-labs/cursor-rules-doctor#readme",
+  "bugs": {
+    "url": "https://github.com/almandas-labs/cursor-rules-doctor/issues"
+  },
+  "keywords": [
+    "cursor",
+    "cursor-rules",
+    "mdc",
+    "lint",
+    "diagnostic"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "private": false
+}
