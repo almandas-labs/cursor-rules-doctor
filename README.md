@@ -5,7 +5,6 @@
 
   **Find structural Cursor rule problems before you trust the rule.**
 
-  [![CI](https://github.com/almandas-labs/cursor-rules-doctor/actions/workflows/ci.yml/badge.svg)](https://github.com/almandas-labs/cursor-rules-doctor/actions/workflows/ci.yml)
   [![Node 20+](https://img.shields.io/badge/node-20%2B-2563EB)](https://nodejs.org/)
   [![MIT](https://img.shields.io/badge/license-MIT-111827)](LICENSE)
 </div>
