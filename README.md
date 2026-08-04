@@ -13,6 +13,8 @@
 
 It does **not** upload your repository, call an API, inspect Cursor internals, or claim that a structurally valid rule was actually activated.
 
+> Need proof that a rule activates and changes behavior—not only a structural PASS? The **€19 Cursor Rules QA Pack** adds before/after tests, a negative control, stale-index diagnostics, and an evidence report. [Review the QA workflow →](https://almandas-marketplace.vercel.app/go?product=cursor-rules-qa-pack&event=product_page_view&target=product&source=cursor_rules_doctor&utm_source=github&utm_medium=readme_above_fold&utm_campaign=codex_recovery&utm_content=activation_proof_bridge_20260804&click_id=b84f59e3-493a-4329-9de1-a23fabffc126)
+
 ## Quick start
 
 From the root of the repository you want to check:
