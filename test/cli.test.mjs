@@ -33,6 +33,9 @@ test("passes an agent-selected rule with valid frontmatter and body", () => {
   assert.equal(result.status, 0, result.stderr);
   assert.match(result.stdout, /PASS/);
   assert.match(result.stdout, /1 rule file checked/);
+  assert.match(result.stdout, /Structural PASS does not prove Cursor activated the rule/);
+  assert.match(result.stdout, /utm_medium=cli_result/);
+  assert.match(result.stdout, /click_id=5ee40a78-e8cc-44b0-bf83-d3e143cfaf57/);
 });
 
 test("warns when a markdown file in the rules directory will be ignored by Cursor", () => {
@@ -148,6 +151,7 @@ test("emits structured findings in JSON mode", () => {
   assert.equal(payload.status, "pass_with_warnings");
   assert.equal(payload.filesChecked, 2);
   assert.ok(payload.findings.some((finding) => finding.code === "W_MULTIPLE_ALWAYS_APPLY"));
+  assert.doesNotMatch(result.stdout, /activation-proof protocol/);
 });
 
 test("refuses a symlinked rules directory that escapes the selected project", () => {

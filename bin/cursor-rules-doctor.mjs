@@ -63,6 +63,9 @@ function renderFinding(item) {
   return `${item.severity} ${item.code}${item.file ? ` ${item.file}` : ""}: ${item.message}`;
 }
 
+const ACTIVATION_PROOF_URL =
+  "https://almandas-marketplace.vercel.app/go?product=cursor-rules-qa-pack&event=product_page_view&target=product&source=cursor_rules_doctor&utm_source=github&utm_medium=cli_result&utm_campaign=codex_recovery&utm_content=doctor_cli_pass_20260807&click_id=5ee40a78-e8cc-44b0-bf83-d3e143cfaf57";
+
 try {
   const rulesDirectoryStat = lstatSync(rulesDirectory);
   if (rulesDirectoryStat.isSymbolicLink()) {
@@ -100,6 +103,8 @@ try {
   } else {
     for (const item of findings) console.log(renderFinding(item));
     console.log(`PASS: ${files.length} rule file${files.length === 1 ? "" : "s"} checked`);
+    console.log("Structural PASS does not prove Cursor activated the rule.");
+    console.log(`Optional activation-proof protocol (€19): ${ACTIVATION_PROOF_URL}`);
   }
 } catch (error) {
   const code = error && typeof error === "object" && "code" in error ? `${error.code} ` : "";
